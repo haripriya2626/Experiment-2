@@ -1,0 +1,146 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #e8f3ff, #f4edff);
+    color: #263247;
+}
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 16px;
+}
+
+.form-card {
+    width: 100%;
+    max-width: 560px;
+    background: #ffffff;
+    padding: 32px;
+    border-radius: 14px;
+    box-shadow: 0 8px 28px rgba(35, 50, 75, 0.12);
+}
+
+h1 {
+    margin: 0 0 8px;
+    text-align: center;
+    color: #244b87;
+}
+
+.subtitle {
+    margin: 0 0 26px;
+    text-align: center;
+    color: #68758a;
+}
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group > label,
+.gender-group legend {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: 600;
+}
+
+input:not([type="radio"]),
+select {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+    background: #fff;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #3977c9;
+    box-shadow: 0 0 0 3px rgba(57, 119, 201, 0.12);
+}
+
+.gender-group {
+    border: 0;
+    padding: 0;
+}
+
+.radio-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin: 4px 18px 4px 0;
+    font-weight: normal;
+}
+
+.error {
+    display: block;
+    min-height: 16px;
+    margin-top: 5px;
+    color: #d62828;
+    font-size: 13px;
+}
+
+.button-group {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+button {
+    flex: 1;
+    padding: 12px;
+    border: 0;
+    border-radius: 7px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.register-btn {
+    background: #2867b2;
+}
+
+.register-btn:hover {
+    background: #1e518e;
+}
+
+.reset-btn {
+    background: #64748b;
+}
+
+.reset-btn:hover {
+    background: #475569;
+}
+
+.form-message {
+    min-height: 22px;
+    margin: 18px 0 0;
+    text-align: center;
+    font-weight: 700;
+}
+
+.form-message.success {
+    color: #16803c;
+}
+
+.form-message.failure {
+    color: #d62828;
+}
+
+@media (max-width: 480px) {
+    .form-card {
+        padding: 22px 18px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+}

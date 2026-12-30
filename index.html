@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page">
+        <section class="form-card">
+            <h1>Student Registration</h1>
+            <p class="subtitle">Please fill in your details to register.</p>
+
+            <form id="registrationForm" novalidate>
+                <div class="form-group">
+                    <label for="studentName">Student Name</label>
+                    <input type="text" id="studentName" placeholder="Enter your full name">
+                    <small class="error" id="studentNameError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="registerNumber">Register Number</label>
+                    <input type="text" id="registerNumber" placeholder="Enter register number">
+                    <small class="error" id="registerNumberError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="example@gmail.com">
+                    <small class="error" id="emailError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="mobile">Mobile Number</label>
+                    <input type="tel" id="mobile" placeholder="Enter 10-digit mobile number" maxlength="10">
+                    <small class="error" id="mobileError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="department">Department</label>
+                    <select id="department">
+                        <option value="">Select your department</option>
+                        <option value="CSE">CSE</option>
+                        <option value="ECE">ECE</option>
+                        <option value="CCE">CCE</option>
+                        <option value="IT">IT</option>
+                        <option value="EEE">EEE</option>
+                        <option value="MECH">MECH</option>
+                    </select>
+                    <small class="error" id="departmentError"></small>
+                </div>
+
+                <fieldset class="form-group gender-group">
+                    <legend>Gender</legend>
+                    <label class="radio-label"><input type="radio" name="gender" value="Male"> Male</label>
+                    <label class="radio-label"><input type="radio" name="gender" value="Female"> Female</label>
+                    <label class="radio-label"><input type="radio" name="gender" value="Other"> Other</label>
+                    <small class="error" id="genderError"></small>
+                </fieldset>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Minimum 8 characters">
+                    <small class="error" id="passwordError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword" placeholder="Re-enter your password">
+                    <small class="error" id="confirmPasswordError"></small>
+                </div>
+
+                <div class="button-group">
+                    <button type="submit" class="register-btn">Register</button>
+                    <button type="reset" class="reset-btn">Reset</button>
+                </div>
+
+                <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
